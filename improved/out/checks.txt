@@ -1,0 +1,9 @@
+firms in file	1115
+dropped from regression: workers blank	5
+dropped from regression: workers zero or negative	1
+dropped from regression: province blank	0
+dropped from regression: industry blank	0
+dropped from regression: any reason	6
+regression sample	1109
+slope of binned residuals vs beta	0.0628282999	0.0628282999	passed
+firms left out vs firms with any blank	6	6	passed

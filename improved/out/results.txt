@@ -1,0 +1,3 @@
+share of firms using robots in 2015: 0.2646 (295 of 1115)
+Figure 3A beta (per sd of log workers): 0.0628 se 0.0135 (HC1), n 1109, columns 14
+standardization: mean ln workers 4.9888, sd 1.7296, over 1109 firms

@@ -1,0 +1,12 @@
+T1 share = ones / all answers	0.264574 vs 0.264574, n 1115 vs 1115	passed
+T2 beta and HC1 se = statsmodels full dummies	0.06282830/0.01351657 vs 0.06282830/0.01351657, n 1109 vs 1109	passed
+T4 1,115-firm file: drops and regression n	blank 5, zero 1, n 1109 vs 1109	passed
+T4b binned-plot slope = beta	0.06282830 vs 0.06282830	passed
+T3 recovery of known slope within 3 se	0.0492 (se 0.0031) vs true 0.05	passed
+T5 printed Appendix Table 1 sd fits an unweighted mean	96 firms: mean 0.0861, sd 0.2806 (printed 0.086, 0.281)	passed
+P1 no standardization	failing tests: T2, T3	caught
+P2 industry fixed effects dropped	failing tests: T2, T3	caught
+P3 blank worker counts read as 1 worker	failing tests: T2, T4	caught
+P4 share over firms with a worker count	failing tests: T1	caught
+T6 missing firm file stops clearly	STOP: input file not found:	passed
+ALL PASSED

@@ -1,0 +1,2 @@
+The files in this folder come from a made-up firm file (test/make_fake.py, 1,115 firms, seed 20261229), never from the authors' data.
+results.txt, checks.txt and binned_fig3a.tsv: python3 code/run_all.py <scratch>/fake1115 out. tests.txt: python3 test/run_tests.py <scratch>.

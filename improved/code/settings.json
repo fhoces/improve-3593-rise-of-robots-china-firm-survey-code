@@ -1,0 +1,18 @@
+{
+  "_note": "Every open choice of the build, with its place in the paper. Frozen options first; see log/frozen.txt.",
+  "firm_file": "firms_2016.csv",
+  "concordance_file": "cic2_to_ifr12.tsv",
+  "columns": {
+    "_note": "Real CEES column names are not known (data restricted). Names below describe the variables the paper names.",
+    "firm_id": "firm_id",
+    "province": "province",
+    "industry_code": "cic4",
+    "robot_use": "use_robots_2015",
+    "workers": "workers_2015"
+  },
+  "industry_grouping": {"value": "ifr12", "options": ["ifr12", "cic2"], "where": "p. 81: industry refers to the 12 industries defined by the IFR; concordance not printed"},
+  "standardize_over": {"value": "all_nonmissing", "options": ["all_nonmissing", "estimation_sample", "fe_residual"], "where": "Figure 3 note: standardized so that 1 means one sd above average; sample of the sd not stated; the axis reads log Workers 2015 (residual), so fe_residual (standardize what is left after the fixed effects) is a second reading, diagnostic only"},
+  "weights": {"value": null, "options": [null, "<column name>"], "where": "no weight named in the paper; Appendix Table 1 sd fits an unweighted mean"},
+  "se_type": {"value": "HC1", "options": ["HC1", "HC0"], "where": "Table 2 note: robust standard errors (Stata robust = HC1)"},
+  "n_bins": {"value": 20, "options": ["integer"], "where": "Figure 3A shows about 20 dots; plot only, does not change beta"}
+}

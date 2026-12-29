@@ -1,0 +1,5 @@
+file	public address	date	sha256	note
+cic2_to_ifr12.tsv	(our own file, built in this improvement)	2026-12-29	b3d3a1471bfe4f644fbd3582d1282c9c553940ee868edc4d6b4330d2fc70d8d1	concordance of Chinese 2-digit industry codes to 12 IFR industries; frozen choice
+firms_2016 (CEES 2016 wave firm file)	https://cep.hkust.edu.hk/news/data-archive-china-employer-employee-survey-cees	not obtained	n/a	restricted: Data Use Application and Agreement Form; private
+article PDF (read, not an input)	https://www.iqds.whu.edu.cn/__local/0/C4/BA/B13C6F1AD72CE4440ACD6011AE0_C006B20F_C2D8B.pdf	2026-12-22	b5b50a70de0f72282c132ae28c389dc129809d43bd10e44ecdbc62cf31522305	read by the census project; not in this repository
+online appendix (read, not an input)	https://www.aeaweb.org/articles/materials/10667	2026-12-22	54d8036a1f9bfda22967e189291987f1d558870cd11c788495c90496df54de49	read by the census project; not in this repository

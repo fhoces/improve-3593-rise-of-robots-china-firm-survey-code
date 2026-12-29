@@ -1,0 +1,11 @@
+choice	value	where in the paper
+industry_grouping	ifr12	p. 81: industry refers to the 12 industries defined by the IFR; concordance not printed
+standardize_over	all_nonmissing	Figure 3 note: standardized so that 1 means one sd above average; sample of the sd not stated; the axis reads log Workers 2015 (residual), so fe_residual (standardize what is left after the fixed effects) is a second reading, diagnostic only
+weights	None	no weight named in the paper; Appendix Table 1 sd fits an unweighted mean
+se_type	HC1	Table 2 note: robust standard errors (Stata robust = HC1)
+n_bins	20	Figure 3A shows about 20 dots; plot only, does not change beta
+column firm_id	firm_id	real CEES name not known
+column province	province	real CEES name not known
+column industry_code	cic4	real CEES name not known
+column robot_use	use_robots_2015	real CEES name not known
+column workers	workers_2015	real CEES name not known
