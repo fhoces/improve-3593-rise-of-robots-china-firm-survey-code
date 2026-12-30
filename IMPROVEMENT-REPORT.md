@@ -5,8 +5,8 @@
 | Study | The Rise of Robots in China |
 | Authors | Hong Cheng, Ruixue Jia, Dandan Li and Hongbin Li, 2019 |
 | Version used | Journal of Economic Perspectives 33(2), 71-88, with its online appendix, https://doi.org/10.1257/jep.33.2.71 |
-| Census score before | 3 of 7: method described in detail; no code or data published: the replication package holds only a statement that the authors hope to publish their survey data later, and a license |
-| Census score after | 4 of 7: code of ours for the firm-survey result of Figure 3A, written from the paper and tested on made-up firm files; the survey data are restricted; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published: the replication package holds only a statement that the authors hope to publish their survey data later, and a license |
+| Census score after | 3 of 6: code of ours for the firm-survey result of Figure 3A, written from the paper and tested on made-up firm files; the survey data are restricted; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 3.79 dollars at API list prices: 1.86 for the searches, the code and its checks and 1.93 for the second check and this repository |
